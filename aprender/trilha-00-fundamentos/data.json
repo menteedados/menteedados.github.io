@@ -1,19 +1,19 @@
-﻿{
+{
   "trilha": {
     "num": "00",
     "titulo": "Fundamentos do Pensamento em Dados",
-    "descricao_curta": "Conteúdo da Trilha 00 para estruturar o pensamento antes das ferramentas.",
-    "descricao_longa": "Acompanhe as aulas da Trilha 00 e desenvolva clareza para entender problemas de dados antes de partir para a execução.",
-    "topico": "Estrutura de Pensamento",
-    "data_lancamento": "Disponível agora"
+    "descricao_curta": "Aprenda a estruturar o pensamento antes de escolher ferramentas para resolver problemas de dados.",
+    "descricao_longa": "A Trilha 00 apresenta os fundamentos do raciocínio em dados: compreender o problema, organizar as ideias e construir clareza antes da execução. Por enquanto, a biblioteca tem uma aula em vídeo; novos conteúdos serão adicionados conforme forem publicados.",
+    "topico": "Fundamentos do pensamento em dados",
+    "data_lancamento": "1 aula disponível"
   },
   "aulas": [
     {
       "num": "01",
-      "titulo": "Vídeo 1 — Trilha 00",
-      "resumo_inline": "Primeira aula da Trilha 00 — Fundamentos do Pensamento em Dados.",
-      "blog_texto": "Assista ao primeiro vídeo da Trilha 00: Fundamentos do Pensamento em Dados.",
-      "link_medium": "",
+      "titulo": "O Que é um Problema de Dados? — Capítulo 1",
+      "resumo_inline": "Antes de buscar outro tutorial, formule a pergunta que você precisa responder.",
+      "blog_texto": "O artigo propõe que a dificuldade para aprender nem sempre está no vídeo ou no professor: muitas vezes, falta clareza sobre o que queremos entender. A partir da pergunta “O que exatamente eu quero entender?”, ele conecta o estudo de ferramentas ao pensamento em dados e mostra, com o exemplo de uma cafeteria, como investigar um acontecimento antes de recorrer a SQL ou Python.",
+      "link_medium": "https://medium.com/@menteedados/o-problema-talvez-n%C3%A3o-seja-o-v%C3%ADdeo-que-voc%C3%AA-est%C3%A1-assistindo-3d2c4ddbce21",
       "youtube_id": "F7oY9BQlOqs",
       "downloads": []
     }

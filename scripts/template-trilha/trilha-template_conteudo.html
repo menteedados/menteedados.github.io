@@ -239,7 +239,7 @@
         .aula-body {
             display: none;
             border-top: 1px solid var(--border-light);
-            padding: 1.5rem;
+            padding: 1.5rem 1.5rem 2.75rem;
         }
 
         .aula-card.open .aula-body {
@@ -279,6 +279,21 @@
 
         .btn-medium:hover {
             background: var(--gold);
+        }
+
+        .aula-comentario {
+            margin-top: 1.75rem;
+            padding: 1.35rem;
+            background: var(--cream, #f9f6f0);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-xl);
+        }
+
+        .aula-comentario p {
+            color: var(--text-light);
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin: 0 0 1rem;
         }
 
         .aula-divider {
@@ -434,7 +449,7 @@
             }
 
             .aula-body {
-                padding: 1.1rem;
+                padding: 1.1rem 1.1rem 2.25rem;
             }
         }
     </style>
@@ -530,8 +545,8 @@
                 <div class="footer-section">
                     <h4>Trilhas</h4>
                     <a href="/trilha-00/">Trilha 00 - Fundamentos</a>
-                    <a href="/trilha-01/">Trilha 01 - Python</a>
-                    <a href="/trilha-02/">Trilha 02 - SQL</a>
+                    <a href="/trilha-01/">Trilha 01 - SQL</a>
+                    <a href="/trilha-02/">Trilha 02 - Python</a>
                     <a href="/trilhas-futuras.html">Todas as trilhas</a>
                 </div>
 
@@ -629,15 +644,7 @@
             </div>
             <div class="aula-body" id="body-${i}">
 
-                <!-- Resumo do post -->
-                <p class="aula-body-label">Resumo do post</p>
-                <p class="aula-blog-texto">${aula.blog_texto}</p>
-                ${aula.link_medium
-                    ? `<a href="${aula.link_medium}" target="_blank" class="btn-medium">📖 Post completo no Medium →</a>`
-                    : ''}
-
-                <!-- Vídeo -->
-                <hr class="aula-divider">
+                <!-- Vídeo primeiro -->
                 <p class="aula-body-label">Vídeo</p>
                 ${aula.youtube_id
                     ? `<div class="aula-video-wrap">
@@ -648,8 +655,17 @@
                                    allowfullscreen></iframe>
                            </div>
                        </div>`
-                    : `<div class="aula-video-empty">📺 Vídeo em breve — enquanto isso, leia o artigo no Medium.</div>`
+                    : `<div class="aula-video-empty">📺 Vídeo em breve.</div>`
                 }
+
+                <!-- Sugestão de leitura -->
+                ${aula.blog_texto || aula.link_medium ? `
+                <hr class="aula-divider">
+                <p class="aula-body-label">Sugestão de leitura</p>
+                ${aula.blog_texto ? `<p class="aula-blog-texto">${aula.blog_texto}</p>` : ''}
+                ${aula.link_medium
+                    ? `<a href="${aula.link_medium}" target="_blank" rel="noopener noreferrer" class="btn-medium">📖 Ler o post completo no Medium →</a>`
+                    : ''}` : ''}
 
                 <!-- Downloads -->
                 ${aula.downloads && aula.downloads.length ? `
@@ -660,6 +676,16 @@
                     `<a href="${d.url}" class="btn-download" target="_blank">${d.label}</a>`
                 ).join('')}
                 </div>` : ''}
+
+                <!-- Dúvidas e conversa ficam nos comentários do vídeo -->
+                <hr class="aula-divider">
+                <section class="aula-comentario" aria-label="Comentários do vídeo">
+                    <p class="aula-body-label">Dúvidas?</p>
+                    <p>Comente sua dúvida diretamente no vídeo do YouTube. Assim, outras pessoas também podem ver e participar da conversa.</p>
+                    ${aula.youtube_id
+                        ? `<a href="https://www.youtube.com/watch?v=${aula.youtube_id}" target="_blank" rel="noopener noreferrer" class="btn-medium">Comentar no YouTube →</a>`
+                        : '<p>Quando o vídeo estiver disponível, você poderá comentar suas dúvidas por lá.</p>'}
+                </section>
 
             </div>
         </div>
