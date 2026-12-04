@@ -1,0 +1,21 @@
+﻿{
+  "trilha": {
+    "num": "00",
+    "titulo": "Fundamentos do Pensamento em Dados",
+    "descricao_curta": "Conteúdo da Trilha 00 para estruturar o pensamento antes das ferramentas.",
+    "descricao_longa": "Acompanhe as aulas da Trilha 00 e desenvolva clareza para entender problemas de dados antes de partir para a execução.",
+    "topico": "Estrutura de Pensamento",
+    "data_lancamento": "Disponível agora"
+  },
+  "aulas": [
+    {
+      "num": "01",
+      "titulo": "Vídeo 1 — Trilha 00",
+      "resumo_inline": "Primeira aula da Trilha 00 — Fundamentos do Pensamento em Dados.",
+      "blog_texto": "Assista ao primeiro vídeo da Trilha 00: Fundamentos do Pensamento em Dados.",
+      "link_medium": "",
+      "youtube_id": "F7oY9BQlOqs",
+      "downloads": []
+    }
+  ]
+}
