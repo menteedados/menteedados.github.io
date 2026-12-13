@@ -3,9 +3,9 @@
     "num": "00",
     "titulo": "Fundamentos do Pensamento em Dados",
     "descricao_curta": "Aprenda a estruturar o pensamento antes de escolher ferramentas para resolver problemas de dados.",
-    "descricao_longa": "A Trilha 00 apresenta os fundamentos do raciocínio em dados: compreender o problema, organizar as ideias e construir clareza antes da execução. Por enquanto, a biblioteca tem uma aula em vídeo; novos conteúdos serão adicionados conforme forem publicados.",
+    "descricao_longa": "A Trilha 00 apresenta os fundamentos do raciocínio em dados: compreender o problema, organizar as ideias e construir clareza antes da execução. A biblioteca reúne as aulas em vídeo e seus textos complementares.",
     "topico": "Fundamentos do pensamento em dados",
-    "data_lancamento": "1 aula disponível"
+    "data_lancamento": "2 aulas disponíveis"
   },
   "aulas": [
     {
@@ -15,6 +15,15 @@
       "blog_texto": "O artigo propõe que a dificuldade para aprender nem sempre está no vídeo ou no professor: muitas vezes, falta clareza sobre o que queremos entender. A partir da pergunta “O que exatamente eu quero entender?”, ele conecta o estudo de ferramentas ao pensamento em dados e mostra, com o exemplo de uma cafeteria, como investigar um acontecimento antes de recorrer a SQL ou Python.",
       "link_medium": "https://medium.com/@menteedados/o-problema-talvez-n%C3%A3o-seja-o-v%C3%ADdeo-que-voc%C3%AA-est%C3%A1-assistindo-3d2c4ddbce21",
       "youtube_id": "F7oY9BQlOqs",
+      "downloads": []
+    },
+    {
+      "num": "02",
+      "titulo": "FATO vs DIMENSÃO: Como separar o que aconteceu do contexto?",
+      "resumo_inline": "Entenda o que representa o acontecimento e o que descreve seu contexto.",
+      "blog_texto": "Você olha para uma planilha de vendas e enxerga apenas linhas e colunas? Algumas informações representam o que aconteceu; outras explicam o contexto desse acontecimento. Neste artigo, exploramos a diferença entre Fato e Dimensão com um experimento simples que pode mudar a maneira como você enxerga os dados e começa a pensar em modelagem.",
+      "link_medium": "https://medium.com/@menteedados/por-que-nosso-c%C3%A9rebro-mistura-fato-e-dimens%C3%A3o-e-como-separar-essas-duas-ideias-c6ba2a05be5f?sharedUserId=menteedados",
+      "youtube_id": "9Ow3tQhuQyU",
       "downloads": []
     }
   ]
